@@ -1,6 +1,6 @@
 # Hi, I'm Chiranjeevi Varma Bhupathiraju 👋
 
-📍 **Hyderabad, India** | ⚛️ **Frontend Developer** | 💼 **Software Engineer @ iSpace Inc.** | **333 DSA**
+📍 **Hyderabad, India** | ⚛️ **Frontend Developer** | 💼 **Software Engineer @ iSpace Inc.** | **500 DSA**
 
 Expert in React.js | 4 Years | Leetcode 500 DSA | Software Engineer @ iSpace, Inc
 Frontend Engineer with around 4 years of experience building scalable enterprise web applications with React.js, Next.js, TypeScript, Redux, Tailwind CSS, and Material UI.
