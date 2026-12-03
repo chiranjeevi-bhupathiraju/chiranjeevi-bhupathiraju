@@ -2,7 +2,7 @@
 
 📍 **Hyderabad, India** | ⚛️ **Frontend Developer** | 💼 **Software Engineer @ iSpace Inc.** | **500 DSA**
 
-GenAI & Agentic Engineer with TTS/ Speech | Next.js, Typescript | Expert in React.js | 4 Years | Leetcode 500 DSA | Software Engineer @ iSpace, Inc
+Generative AI & Agentic AI Engineer | Full-Stack Developer (Next.js, Expert in React.js, TypeScript) | TTS & Speech AI | 4 Years of Experience | Software Engineer @ iSpace, Inc.
 Frontend Engineer with around 4 years of experience building scalable enterprise web applications with React.js, Next.js, TypeScript, Redux, Tailwind CSS, and Material UI.
 
 
